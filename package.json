@@ -31,7 +31,11 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-import-resolver-typescript": "^4.4.6",
     "eslint-plugin-better-tailwindcss": "^4.12.0",
+<<<<<<< HEAD
     "eslint-plugin-import-x": "^4.20.5",
+=======
+    "eslint-plugin-import-x": "^4.20.4",
+>>>>>>> 135863a89f267e140fb7ab2d416c3c0bb8efa12d
     "eslint-plugin-pinia": "^0.4.2",
     "eslint-plugin-vue": "^10.14.0",
     "eslint-webpack-plugin": "^6.0.0",
