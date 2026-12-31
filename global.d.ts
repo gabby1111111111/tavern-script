@@ -10,10 +10,13 @@ declare module '*.css' {
   const content: unknown;
   export default content;
 }
+<<<<<<< HEAD
 declare module '*.scss' {
   const content: unknown;
   export default content;
 }
+=======
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
 declare module '*.html' {
   const content: string;
   export default content;
